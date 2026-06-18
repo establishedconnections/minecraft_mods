@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "quicktoggle",
+  "version": "${version}",
+  "name": "QuickToggle",
+  "description": "Manage resource packs and mods from inside Minecraft with a modern GUI.",
+  "authors": [
+    "QuickToggle Contributors"
+  ],
+  "contact": {
+    "homepage": "https://github.com/quicktoggle/quicktoggle",
+    "sources": "https://github.com/quicktoggle/quicktoggle"
+  },
+  "license": "MIT",
+  "icon": "assets/quicktoggle/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.quicktoggle.QuickToggleClient"
+    ],
+    "modmenu": [
+      "com.quicktoggle.integration.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "quicktoggle.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "cloth-config": "*"
+  }
+}
